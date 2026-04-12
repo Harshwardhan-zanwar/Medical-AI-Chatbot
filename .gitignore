@@ -1,0 +1,20 @@
+.env
+# virtual environment
+Medicalbot/
+venv/
+env/
+
+# python cache
+__pycache__/
+*.pyc
+
+# environment variables
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Project specific
+chroma_db/
+test_rag.py

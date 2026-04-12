@@ -17,7 +17,7 @@ CHUNK_OVERLAP = int(os.getenv("CHUNK_OVERLAP", "50"))
 EMBEDDING_MODEL = os.getenv("EMBEDDING_MODEL", "sentence-transformers/all-MiniLM-L6-v2")
 
 # LLM Settings (Groq)
-LLM_MODEL = os.getenv("LLM_MODEL", "llama-3.1-70b-versatile")  # Updated to supported model
+LLM_MODEL = os.getenv("LLM_MODEL", "llama-3.3-70b-versatile")  # Updated to currently supported model
 GROQ_API_KEY = os.getenv("GROQ_API_KEY")
 if not GROQ_API_KEY:
     raise ValueError("GROQ_API_KEY not found in environment variables. Check your .env file.")
