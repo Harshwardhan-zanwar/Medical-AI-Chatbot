@@ -17,3 +17,4 @@ pypdf
 python-dotenv
 langchain-huggingface
 langchain-chroma
+gunicorn
