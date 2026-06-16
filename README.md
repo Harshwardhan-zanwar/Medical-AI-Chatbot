@@ -2,7 +2,6 @@
 
 MediMind AI is a state-of-the-art, end-to-end Medical Chatbot built using **Retrieval-Augmented Generation (RAG)**. It provides domain-grounded answers from medical literature using local vector storage and high-speed LLM inference.
 
-![MediMind UI Mockup]
 <img width="1919" height="909" alt="image" src="https://github.com/user-attachments/assets/37e9e1c1-0fea-464a-b264-40ab9402bc71" />
 
 ---
